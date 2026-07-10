@@ -43,6 +43,10 @@ class NAADBrain:
 
         print("NAAD:", welcome)
 
+        user_message = input("\nYou : ")
+
+        self.conversation.receive(user_message)
+
         print("\n------ VOICE ------")
 
         audio = self.voice.listen()

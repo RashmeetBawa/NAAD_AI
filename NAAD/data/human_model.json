@@ -1,0 +1,59 @@
+{
+    "identity": {
+        "name": "Rio"
+    },
+    "companion_model": {
+        "name": "Dad",
+        "type": "Family Member",
+        "relationship": "",
+        "traits": [
+            "Funny"
+        ],
+        "reason": "",
+        "expectations": []
+    },
+    "behaviour": {
+        "engine": "Behaviour",
+        "confidence": 0.88,
+        "findings": [
+            "Short responses observed"
+        ],
+        "metrics": {
+            "session_duration": 14.4,
+            "message_count": 0,
+            "average_reply_time": 0,
+            "average_message_length": 0
+        }
+    },
+    "context": {
+        "projects": [],
+        "goals": [],
+        "important_events": [],
+        "relationships": [],
+        "current_focus": ""
+    },
+    "memory": {
+        "engine": "Memory",
+        "profile_loaded": false,
+        "recent_memories": 1,
+        "long_term_memories": 1,
+        "conversation_count": 1
+    },
+    "human_state": {
+        "energy": "Unknown",
+        "engagement": "Unknown",
+        "focus": "Unknown"
+    },
+    "resonance": {
+        "overall": 100,
+        "communication": 100,
+        "routine": 100,
+        "behaviour": 100
+    },
+    "voice": {
+        "average_volume": 0.0045,
+        "peak_volume": 0.104,
+        "energy": "Low",
+        "silence_ratio": 0.84
+    }
+}

@@ -6,7 +6,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("🧠 NAAD AI")
+st.title("NAAD AI")
 st.subheader("When Words Fail, Understanding Begins.")
 
 st.write(

@@ -6,8 +6,8 @@ class ConversationBlueprintEngine:
         conversation_manager
     ):
 
-        intent = conversation_understanding.get("intent")
-        goal = conversation_manager.get("goal")
+        emotion = conversation_understanding.get("emotion", "Neutral")
+        intent = conversation_understanding.get("intent", "Conversation")
 
         blueprint = {
 
@@ -23,44 +23,66 @@ class ConversationBlueprintEngine:
 
         }
 
-        # ---------------- Greeting ----------------
+        # ---------------- GREETING ----------------
 
         if intent == "Greeting":
 
             blueprint["opening"] = "Warm Greeting"
+            blueprint["validation"] = ""
             blueprint["curiosity"] = "Check-in"
+            blueprint["ending"] = "Stay Connected"
 
-        # ---------------- Positive ----------------
+        # ---------------- CELEBRATION ----------------
 
-        elif goal == "Build Connection":
+        elif intent == "Celebration" or emotion == "Joy":
 
             blueprint["opening"] = "Celebrate Mood"
-            blueprint["validation"] = "Acknowledge Positive Emotion"
+            blueprint["validation"] = "Celebrate Achievement"
             blueprint["curiosity"] = "Ask About Experience"
-            blueprint["ending"] = "Keep Conversation Going"
+            blueprint["ending"] = "Celebrate Together"
 
-        # ---------------- Support ----------------
+        # ---------------- SAD ----------------
 
-        elif goal == "Provide Support":
+        elif emotion in ["Sad", "Negative"]:
 
             blueprint["opening"] = "Gentle Presence"
             blueprint["validation"] = "Validate Emotion"
             blueprint["curiosity"] = "Explore Gently"
             blueprint["ending"] = "Offer Support"
 
-        # ---------------- Help ----------------
+        # ---------------- FATIGUE ----------------
 
-        elif goal == "Answer":
+        elif emotion == "Fatigue":
+
+            blueprint["opening"] = "Quiet Presence"
+            blueprint["validation"] = "Acknowledge Fatigue"
+            blueprint["curiosity"] = "Explore Gently"
+            blueprint["ending"] = "Encourage Rest"
+
+        # ---------------- ANGER ----------------
+
+        elif emotion == "Anger":
+
+            blueprint["opening"] = "Calm Presence"
+            blueprint["validation"] = "Validate Emotion"
+            blueprint["curiosity"] = "Understand Situation"
+            blueprint["ending"] = "Stay Present"
+
+        # ---------------- HELP ----------------
+
+        elif intent == "Help Seeking":
 
             blueprint["opening"] = "Ready To Help"
             blueprint["validation"] = "Understand Question"
-            blueprint["ending"] = "Invite More"
+            blueprint["curiosity"] = "Clarify Need"
+            blueprint["ending"] = "Offer Guidance"
 
-        # ---------------- Explore ----------------
+        # ---------------- DEFAULT ----------------
 
         else:
 
             blueprint["opening"] = "Natural Start"
+            blueprint["validation"] = ""
             blueprint["curiosity"] = "Learn More"
             blueprint["ending"] = "Stay Connected"
 

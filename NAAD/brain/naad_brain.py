@@ -7,6 +7,7 @@ from engines.observation_engine_v2 import ObservationEngine
 from engines.understanding_engine import UnderstandingEngine
 from engines.reasoning_engine import ReasoningEngine
 from engines.companion_engine import CompanionEngine
+from engines.learning_engine import LearningEngine
 from engines.response_engine import ResponseEngine
 from engines.relationship_engine import RelationshipEngine
 from engines.conversation_engine import ConversationEngine
@@ -32,6 +33,7 @@ class NAADBrain:
         self.understanding = UnderstandingEngine()
         self.reasoning = ReasoningEngine()
         self.companion = CompanionEngine()
+        self.learning = LearningEngine()
         self.response = ResponseEngine()
         self.relationship = RelationshipEngine()
         self.conversation = ConversationEngine()
@@ -154,6 +156,17 @@ class NAADBrain:
 
         print(relationship)
 
+        print("\n------ LEARNING ------")
+
+        learning = self.learning.analyse(
+            conversation_understanding,
+            observation,
+            relationship,
+            human
+        )
+
+        print(learning)
+
         print("\n------ CONVERSATION MANAGER ------")
 
         conversation_manager = self.conversation_manager.analyse(
@@ -185,9 +198,11 @@ class NAADBrain:
         print("\n------ RESPONSE ------")
 
         response = self.response.generate(
-            blueprint,
-            companion_personality,
-            reasoning
+            conversation_manager,
+            conversation_understanding,
+            reasoning,
+            companion,
+            companion_personality
         )
 
         print(response)
@@ -214,6 +229,7 @@ class NAADBrain:
             "understanding": understanding,
             "reasoning": reasoning,
             "companion": companion,
+            "learning": learning,
             "relationship": relationship,
             "response": response,
             "conversation": self.conversation.get_history()

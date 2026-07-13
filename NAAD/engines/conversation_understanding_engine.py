@@ -55,6 +55,45 @@ class ConversationUnderstandingEngine:
 
             })
 
+        # ---------------- Negative Status ----------------
+
+        elif any(phrase in text for phrase in [
+            "not good",
+            "not well",
+            "not ok",
+            "not great",
+            "not happy",
+            "don't feel good",
+            "do not feel good",
+            "feeling bad",
+            "i feel bad",
+            "bad day",
+            "terrible",
+            "awful",
+            "anxious",
+            "horrible"
+
+        ]):
+
+            result.update({
+
+                "intent": "Status Update",
+
+                "emotion": "Negative",
+
+                "need": "Comfort",
+
+                "conversation_stage": "Opening",
+
+                "openness": "Medium",
+
+                "risk": "Medium",
+
+                "confidence": 0.95
+
+            })
+
+
         # ---------------- Positive ----------------
 
         elif any(word in text for word in [

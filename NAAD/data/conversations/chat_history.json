@@ -127,6 +127,54 @@
         {
             "role": "naad",
             "message": "\ud83d\ude0a That's wonderful to hear.\n\nI'm really glad you're talking to me.\n\nTell me what happened today.\n\nI'm here with you."
+        },
+        {
+            "role": "user",
+            "message": "good"
+        },
+        {
+            "role": "naad",
+            "message": "That makes me smile.\n\nI'm here with you.\n\nMoments like these deserve to be celebrated.\n\nSo... what adventure happened today? \ud83d\ude04\n\nWhenever you're ready."
+        },
+        {
+            "role": "user",
+            "message": "not good"
+        },
+        {
+            "role": "naad",
+            "message": "\ud83d\ude0a That's wonderful to hear.\n\nI'm listening.\n\nLet's enjoy this moment together.\n\nAlright, tell me the whole story.\n\nTake your time."
+        },
+        {
+            "role": "user",
+            "message": "not good"
+        },
+        {
+            "role": "naad",
+            "message": "I'm right here.\n\nThank you for sharing.\n\nSo... what adventure happened today? \ud83d\ude04\n\nI'm here."
+        },
+        {
+            "role": "user",
+            "message": "not good"
+        },
+        {
+            "role": "naad",
+            "message": "Take your time.\n\nI'm listening.\n\nI'm here to listen whenever you're ready.\n\nWhenever you're ready."
+        },
+        {
+            "role": "user",
+            "message": "i got selected today"
+        },
+        {
+            "role": "naad",
+            "message": "Hey.\n\nI'm listening.\n\nHelp me understand.\n\nWhenever you're ready."
+        },
+        {
+            "role": "user",
+            "message": "I got selected today"
+        },
+        {
+            "role": "naad",
+            "message": "Looks like today treated you well.\n\nI'm listening.\n\nI have a feeling something interesting happened.\n\nTake your time."
         }
     ]
 }

@@ -16,6 +16,7 @@ from engines.human_model_engine import HumanModelEngine
 from engines.conversation_manager_engine import ConversationManagerEngine
 from engines.conversation_blueprint_engine import ConversationBlueprintEngine
 from engines.companion_personality_engine import CompanionPersonalityEngine
+from engines.voice_response_engine import VoiceResponseEngine
 
 
 class NAADBrain:
@@ -42,6 +43,7 @@ class NAADBrain:
         self.blueprint = ConversationBlueprintEngine()
         self.companion_personality = CompanionPersonalityEngine()
         self.human = HumanModelEngine()
+        self.voice_response = VoiceResponseEngine()
 
         print("NAAD Brain Ready!")
 
@@ -216,6 +218,18 @@ class NAADBrain:
         print("\n------ FINAL RESPONSE ------")
 
         print("NAAD:", reply)
+
+        self.voice_response.speak(
+
+            text=reply,
+
+            emotion=conversation_understanding["emotion"],
+
+            conversation_style=reasoning["conversation_style"],
+
+            priority=reasoning["priority"]
+
+        )
 
         return {
             "conversation_understanding": conversation_understanding,

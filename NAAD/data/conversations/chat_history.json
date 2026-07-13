@@ -175,6 +175,22 @@
         {
             "role": "naad",
             "message": "Looks like today treated you well.\n\nI'm listening.\n\nI have a feeling something interesting happened.\n\nTake your time."
+        },
+        {
+            "role": "user",
+            "message": "hi naad i feel tired"
+        },
+        {
+            "role": "naad",
+            "message": "Hi.\n\nI'm listening.\n\nYou deserve some rest.\n\nWould you like to tell me what happened?\n\nI'm here."
+        },
+        {
+            "role": "user",
+            "message": "hi"
+        },
+        {
+            "role": "naad",
+            "message": "Hey.\n\nI'm listening.\n\nHelp me understand.\n\nI'm here."
         }
     ]
 }

@@ -19,7 +19,7 @@
             "Short responses observed"
         ],
         "metrics": {
-            "session_duration": 27.0,
+            "session_duration": 35.9,
             "message_count": 0,
             "average_reply_time": 0,
             "average_message_length": 0
@@ -35,9 +35,9 @@
     "memory": {
         "engine": "Memory",
         "profile_loaded": false,
-        "recent_memories": 24,
+        "recent_memories": 26,
         "long_term_memories": 1,
-        "conversation_count": 43
+        "conversation_count": 47
     },
     "human_state": {
         "energy": "Unknown",
@@ -51,9 +51,9 @@
         "behaviour": 100
     },
     "voice": {
-        "average_volume": 0.006,
-        "peak_volume": 0.3927,
+        "average_volume": 0.0,
+        "peak_volume": 0.001,
         "energy": "Low",
-        "silence_ratio": 0.91
+        "silence_ratio": 1.0
     }
 }

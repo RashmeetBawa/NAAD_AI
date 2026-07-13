@@ -1,27 +1,28 @@
 class ResponseEngine:
 
-    def generate(self, reasoning, companion):
+    def generate(
+        self,
+        blueprint,
+        personality,
+        reasoning
+    ):
 
-        priority = reasoning.get("priority", "Medium")
+        parts = []
 
-        style = reasoning.get("conversation_style", "Warm")
+        # Opening
+        if personality.get("opening"):
+            parts.append(personality["opening"])
 
-        reply = companion.get("response", "")
+        # Validation
+        if personality.get("validation"):
+            parts.append(personality["validation"])
 
-        if priority == "High":
+        # Curiosity
+        if personality.get("curiosity"):
+            parts.append(personality["curiosity"])
 
-            return (
-                f"{reply}\n\n"
-                "Take your time. I'm here with you."
-            )
+        # Ending
+        if personality.get("ending"):
+            parts.append(personality["ending"])
 
-        elif style == "Warm":
-
-            return (
-                f"{reply}\n\n"
-                "You don't have to explain everything immediately."
-            )
-
-        else:
-
-            return reply
+        return "\n\n".join(parts)

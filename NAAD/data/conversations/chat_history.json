@@ -3,6 +3,130 @@
         {
             "role": "user",
             "message": "I feel overwhelmed today."
+        },
+        {
+            "role": "user",
+            "message": "crazy"
+        },
+        {
+            "role": "naad",
+            "message": "You've been quiet today. I'm listening whenever you're ready.\n\nTake your time. I'm here with you."
+        },
+        {
+            "role": "user",
+            "message": "good"
+        },
+        {
+            "role": "naad",
+            "message": "You've been quiet today. I'm listening whenever you're ready.\n\nTake your time. I'm here with you."
+        },
+        {
+            "role": "user",
+            "message": "good"
+        },
+        {
+            "role": "naad",
+            "message": "You've been quiet today. I'm listening whenever you're ready.\n\nTake your time. I'm here with you."
+        },
+        {
+            "role": "user",
+            "message": "good"
+        },
+        {
+            "role": "naad",
+            "message": "\ud83d\ude0a I'm really glad to hear that.\n\nWhat made today feel good?"
+        },
+        {
+            "role": "user",
+            "message": "exhausted"
+        },
+        {
+            "role": "naad",
+            "message": "You've been quiet today. I'm listening whenever you're ready.\n\nI'd like to understand you a little better."
+        },
+        {
+            "role": "user",
+            "message": "nothing"
+        },
+        {
+            "role": "naad",
+            "message": "You've been quiet today. I'm listening whenever you're ready.\n\nI'd like to understand you a little better."
+        },
+        {
+            "role": "user",
+            "message": "can you help me?"
+        },
+        {
+            "role": "naad",
+            "message": "You've been quiet today. I'm listening whenever you're ready.\n\nI'd like to understand you a little better."
+        },
+        {
+            "role": "user",
+            "message": "happy"
+        },
+        {
+            "role": "naad",
+            "message": "\ud83d\ude0a I'm really glad to hear that.\n\nWhat made today feel good?"
+        },
+        {
+            "role": "user",
+            "message": "okay"
+        },
+        {
+            "role": "naad",
+            "message": "You've been quiet today. I'm listening whenever you're ready.\n\nI'd like to understand you a little better."
+        },
+        {
+            "role": "user",
+            "message": "tired"
+        },
+        {
+            "role": "naad",
+            "message": "You've been quiet today. I'm listening whenever you're ready.\n\nI'd like to understand you a little better."
+        },
+        {
+            "role": "user",
+            "message": "got seleced today"
+        },
+        {
+            "role": "naad",
+            "message": "You've been quiet today. I'm listening whenever you're ready.\n\nI'd like to understand you a little better."
+        },
+        {
+            "role": "user",
+            "message": "excited"
+        },
+        {
+            "role": "naad",
+            "message": "You've been quiet today. I'm listening whenever you're ready.\n\nI'd like to understand you a little better."
+        },
+        {
+            "role": "user",
+            "message": "good"
+        },
+        {
+            "role": "user",
+            "message": "good"
+        },
+        {
+            "role": "user",
+            "message": "good"
+        },
+        {
+            "role": "user",
+            "message": "good"
+        },
+        {
+            "role": "naad",
+            "message": "\ud83d\ude0a I'm really glad to hear that.\n\nWhat made today feel good?"
+        },
+        {
+            "role": "user",
+            "message": "good"
+        },
+        {
+            "role": "naad",
+            "message": "\ud83d\ude0a That's wonderful to hear.\n\nI'm really glad you're talking to me.\n\nTell me what happened today.\n\nI'm here with you."
         }
     ]
 }

@@ -8,8 +8,13 @@ from engines.understanding_engine import UnderstandingEngine
 from engines.reasoning_engine import ReasoningEngine
 from engines.companion_engine import CompanionEngine
 from engines.response_engine import ResponseEngine
+from engines.relationship_engine import RelationshipEngine
 from engines.conversation_engine import ConversationEngine
+from engines.conversation_understanding_engine import ConversationUnderstandingEngine
 from engines.human_model_engine import HumanModelEngine
+from engines.conversation_manager_engine import ConversationManagerEngine
+from engines.conversation_blueprint_engine import ConversationBlueprintEngine
+from engines.companion_personality_engine import CompanionPersonalityEngine
 
 
 class NAADBrain:
@@ -28,7 +33,12 @@ class NAADBrain:
         self.reasoning = ReasoningEngine()
         self.companion = CompanionEngine()
         self.response = ResponseEngine()
+        self.relationship = RelationshipEngine()
         self.conversation = ConversationEngine()
+        self.conversation_understanding = ConversationUnderstandingEngine()
+        self.conversation_manager = ConversationManagerEngine()
+        self.blueprint = ConversationBlueprintEngine()
+        self.companion_personality = CompanionPersonalityEngine()
         self.human = HumanModelEngine()
 
         print("NAAD Brain Ready!")
@@ -47,6 +57,16 @@ class NAADBrain:
 
         self.conversation.receive(user_message)
 
+        print("\n------ CONVERSATION UNDERSTANDING ------")
+
+        conversation_understanding = (
+            self.conversation_understanding.analyse(
+                user_message
+            )
+        )
+
+        print(conversation_understanding)
+
         print("\n------ VOICE ------")
 
         audio = self.voice.listen()
@@ -63,8 +83,6 @@ class NAADBrain:
 
         self.human.update_voice(voice)
 
-        # ---------------- BEHAVIOUR ----------------
-
         print("\n------ BEHAVIOUR ------")
 
         behaviour = self.behaviour.analyse()
@@ -72,8 +90,6 @@ class NAADBrain:
         print(behaviour)
 
         self.human.update_behaviour(behaviour)
-
-        # ---------------- MEMORY ----------------
 
         print("\n------ MEMORY ------")
 
@@ -83,23 +99,17 @@ class NAADBrain:
 
         self.human.update_memory(memory)
 
-        # ---------------- HUMAN MODEL ----------------
-
         print("\n------ HUMAN MODEL ------")
 
         human = self.human.get_model()
 
         print(human)
 
-        # ---------------- BASELINE ----------------
-
         print("\n------ BASELINE ------")
 
         baseline = self.baseline.analyse(human)
 
         print(baseline)
-
-        # ---------------- OBSERVATION ----------------
 
         print("\n------ OBSERVATION ------")
 
@@ -111,8 +121,6 @@ class NAADBrain:
 
         print(observation)
 
-        # ---------------- UNDERSTANDING ----------------
-
         print("\n------ UNDERSTANDING ------")
 
         understanding = self.understanding.analyse(
@@ -121,8 +129,6 @@ class NAADBrain:
         )
 
         print(understanding)
-
-        # ---------------- REASONING ----------------
 
         print("\n------ REASONING ------")
 
@@ -136,17 +142,52 @@ class NAADBrain:
         print("\n------ COMPANION ------")
 
         companion = self.companion.analyse(
-             reasoning,
-             human
-         )
-        
+            reasoning,
+            human
+        )
+
         print(companion)
+
+        print("\n------ RELATIONSHIP ------")
+
+        relationship = self.relationship.update_after_conversation()
+
+        print(relationship)
+
+        print("\n------ CONVERSATION MANAGER ------")
+
+        conversation_manager = self.conversation_manager.analyse(
+            conversation_understanding,
+            relationship,
+            understanding
+        )
+
+        print(conversation_manager)
+
+        print("\n------ CONVERSATION BLUEPRINT ------")
+
+        blueprint = self.blueprint.analyse(
+            conversation_understanding,
+            conversation_manager
+        )
+
+        print(blueprint)
+
+        print("\n------ COMPANION PERSONALITY ------")
+
+        companion_personality = self.companion_personality.analyse(
+             blueprint,
+             human["companion_model"]
+        )
+
+        print(companion_personality)
 
         print("\n------ RESPONSE ------")
 
         response = self.response.generate(
-            reasoning,
-            companion
+            blueprint,
+            companion_personality,
+            reasoning
         )
 
         print(response)
@@ -158,11 +199,11 @@ class NAADBrain:
         )
 
         print("\n------ FINAL RESPONSE ------")
+
         print("NAAD:", reply)
 
-        # ---------------- RETURN ----------------
-
         return {
+            "conversation_understanding": conversation_understanding,
             "voice": voice,
             "vision": vision,
             "behaviour": behaviour,
@@ -173,6 +214,7 @@ class NAADBrain:
             "understanding": understanding,
             "reasoning": reasoning,
             "companion": companion,
+            "relationship": relationship,
             "response": response,
             "conversation": self.conversation.get_history()
         }

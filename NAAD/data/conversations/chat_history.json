@@ -191,6 +191,14 @@
         {
             "role": "naad",
             "message": "Hey.\n\nI'm listening.\n\nHelp me understand.\n\nI'm here."
+        },
+        {
+            "role": "user",
+            "message": "good"
+        },
+        {
+            "role": "naad",
+            "message": "Hey.\n\nI'm listening.\n\nLet's enjoy this moment together.\n\nTell me more.\n\nWhenever you're ready."
         }
     ]
 }

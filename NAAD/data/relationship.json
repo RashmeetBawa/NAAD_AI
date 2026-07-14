@@ -1,15 +1,15 @@
 {
     "relationship_age_days": 0,
-    "interaction_count": 25,
-    "trust": 75,
-    "comfort": 75,
-    "familiarity": 75,
+    "interaction_count": 31,
+    "trust": 81,
+    "comfort": 81,
+    "familiarity": 81,
     "preferred_style": "Warm",
     "preferred_mode": "Voice",
     "humour_level": 50,
     "conversation_depth": 0,
     "initiative_score": 50,
-    "last_interaction": "2026-07-14 10:37:09.482479",
+    "last_interaction": "2026-07-15 01:03:43.660251",
     "usual_time": "",
     "important_moments": []
 }

@@ -73,6 +73,72 @@ class HumanModelEngine:
 
     # ------------------------
 
+    def update_state(
+
+    self,
+
+    conversation_understanding
+
+):
+
+        self.model["human_state"] = {
+
+            "emotion": conversation_understanding.get(
+                "emotion",
+                "Unknown"
+            ),
+
+            "energy": conversation_understanding.get(
+                "energy",
+                "Unknown"
+            ),
+
+            "need": conversation_understanding.get(
+                "need",
+                "Unknown"
+            ),
+
+            "topic": conversation_understanding.get(
+                "topic",
+                "General"
+            ),
+
+            "risk": conversation_understanding.get(
+                "risk",
+                "Low"
+            )
+
+        }
+
+    def update_context(
+
+    self,
+
+    conversation_understanding
+
+):
+
+        self.model["context"]["current_focus"] = (
+            conversation_understanding.get(
+                "topic",
+                ""
+            )
+        )
+
+        self.model["context"]["last_emotion"] = (
+            conversation_understanding.get(
+                "emotion",
+                ""
+            )
+        )
+
+        self.model["context"]["last_need"] = (
+            conversation_understanding.get(
+                "need",
+                ""
+            )
+        )
+
     def get_model(self):
 
         return self.load()

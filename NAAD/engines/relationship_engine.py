@@ -57,30 +57,136 @@ class RelationshipEngine:
         with open(FILE_PATH, "w") as file:
             json.dump(relationship, file, indent=4)
 
-    def update_after_conversation(self):
+    # def update_after_conversation(self):
+
+    def update_after_conversation(
+
+        self,
+
+        conversation_understanding,
+
+        learning
+
+    ):
 
         relationship = self.load()
 
         relationship["interaction_count"] += 1
 
-        relationship["trust"] = min(
-            relationship["trust"] + 1,
-            100
+        emotion = conversation_understanding.get(
+            "emotion",
+            "Neutral"
         )
 
-        relationship["comfort"] = min(
-            relationship["comfort"] + 1,
-            100
+        intent = conversation_understanding.get(
+            "intent",
+            "Conversation"
         )
 
-        relationship["familiarity"] = min(
-            relationship["familiarity"] + 1,
-            100
-        )
+        # --------------------------------------------
+        # Trust grows faster when user opens up
+        # --------------------------------------------
+
+        if emotion in [
+            "Sad",
+            "Negative",
+            "Fatigue",
+            "Anxiety"
+        ]:
+
+            relationship["trust"] = min(
+                relationship["trust"] + 2,
+                100
+            )
+
+            relationship["comfort"] = min(
+                relationship["comfort"] + 2,
+                100
+            )
+
+        else:
+
+            relationship["trust"] = min(
+                relationship["trust"] + 1,
+                100
+            )
+
+            relationship["comfort"] = min(
+                relationship["comfort"] + 1,
+                100
+            )
+
+        # --------------------------------------------
+        # Familiarity
+        # --------------------------------------------
+
+        if learning.get("confidence", 0) >= 0.8:
+
+            relationship["familiarity"] = min(
+                relationship["familiarity"] + 1,
+                100
+            )
+
+        # --------------------------------------------
+        # Conversation Depth
+        # --------------------------------------------
+
+        if intent in [
+            "Emotional Sharing",
+            "Help Seeking"
+        ]:
+
+            relationship["conversation_depth"] = min(
+                relationship["conversation_depth"] + 2,
+                100
+            )
+
+        else:
+
+            relationship["conversation_depth"] = min(
+                relationship["conversation_depth"] + 1,
+                100
+            )
+
+        # --------------------------------------------
+        # Initiative Score
+        # --------------------------------------------
+
+        if intent == "Greeting":
+
+            relationship["initiative_score"] = min(
+                relationship["initiative_score"] + 1,
+                100
+            )
+
+        # --------------------------------------------
+        # Last Interaction
+        # --------------------------------------------
 
         relationship["last_interaction"] = str(
             datetime.now()
         )
+
+        # relationship["interaction_count"] += 1
+
+        # relationship["trust"] = min(
+        #     relationship["trust"] + 1,
+        #     100
+        # )
+
+        # relationship["comfort"] = min(
+        #     relationship["comfort"] + 1,
+        #     100
+        # )
+
+        # relationship["familiarity"] = min(
+        #     relationship["familiarity"] + 1,
+        #     100
+        # )
+
+        # relationship["last_interaction"] = str(
+        #     datetime.now()
+        # )
 
         self.save(relationship)
 

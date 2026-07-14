@@ -19,8 +19,8 @@ class VoiceResponseEngine:
         )
 
         # Default Voice
-        self.voice_id = "EXAVITQu4vr4xnSDxMaL"      # Rachel
-        self.model_id = "eleven_multilingual_v2"
+        self.voice_id = "MF3mGyEYCl7XYWbV9V6O"      # Rachel
+        self.model_id = "eleven_turbo_v2_5"
 
         print("Voice Response Engine Ready!")
 

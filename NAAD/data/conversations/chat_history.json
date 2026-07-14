@@ -199,6 +199,54 @@
         {
             "role": "naad",
             "message": "Hey.\n\nI'm listening.\n\nLet's enjoy this moment together.\n\nTell me more.\n\nWhenever you're ready."
+        },
+        {
+            "role": "user",
+            "message": "sleepy"
+        },
+        {
+            "role": "naad",
+            "message": "Hi.\n\nThank you for sharing.\n\nYou deserve some rest.\n\nI'm here to listen whenever you're ready.\n\nWhenever you're ready."
+        },
+        {
+            "role": "user",
+            "message": "sleepy"
+        },
+        {
+            "role": "naad",
+            "message": "I'm here.\n\nI'm listening.\n\nYou deserve some rest.\n\nWould you like to tell me what happened?\n\nI'm here."
+        },
+        {
+            "role": "user",
+            "message": "sleepy as hell"
+        },
+        {
+            "role": "naad",
+            "message": "I'm here.\n\nThank you for sharing.\n\nLet's take things slowly.\n\nWould you like to tell me what happened?\n\nWhenever you're ready."
+        },
+        {
+            "role": "user",
+            "message": "had a bad day"
+        },
+        {
+            "role": "naad",
+            "message": "Take your time.\n\nI'm here with you.\n\nWhat has been on your mind today?\n\nI'm here."
+        },
+        {
+            "role": "user",
+            "message": "i have been struggling with studies and dont know what to do"
+        },
+        {
+            "role": "naad",
+            "message": "I'm here.\n\nI'm here with you.\n\nTell me more.\n\nI'm here."
+        },
+        {
+            "role": "user",
+            "message": "suggest me something"
+        },
+        {
+            "role": "naad",
+            "message": "Hi.\n\nI'm listening.\n\nI'd like to know more.\n\nWhenever you're ready."
         }
     ]
 }

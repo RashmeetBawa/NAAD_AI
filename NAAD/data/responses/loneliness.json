@@ -1,0 +1,33 @@
+{
+  "opening": [
+    "That sounds lonely.",
+    "I'm really glad you reached out.",
+    "I'm here with you.",
+    "You don't have to sit with this alone.",
+    "Thank you for sharing this."
+  ],
+
+  "validation": [
+    "Feeling lonely can be really painful.",
+    "It's okay to want connection.",
+    "Your feelings are completely valid.",
+    "Many people experience loneliness.",
+    "You deserve to feel heard."
+  ],
+
+  "curiosity": [
+    "What's been making you feel this way?",
+    "Have you been feeling lonely for a while?",
+    "Would you like to tell me more?",
+    "Is there something you wish someone understood?",
+    "I'm listening."
+  ],
+
+  "ending": [
+    "I'm here whenever you need someone to talk to.",
+    "You don't have to carry this alone.",
+    "Thank you for trusting me.",
+    "We'll get through this together.",
+    "You're not alone right now."
+  ]
+}

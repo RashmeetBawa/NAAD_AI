@@ -1,0 +1,33 @@
+{
+  "opening":[
+      "I'm here.",
+      "Take your time.",
+      "You don't have to rush.",
+      "I'm listening.",
+      "You can tell me anything."
+  ],
+
+  "validation":[
+      "That sounds really difficult.",
+      "I'm sorry you're dealing with this.",
+      "Your feelings are completely valid.",
+      "That must have been exhausting.",
+      "You shouldn't have to face this alone."
+  ],
+
+  "curiosity":[
+      "Would you like to tell me what happened?",
+      "What's been on your mind?",
+      "When did this start?",
+      "What made today difficult?",
+      "I'm listening."
+  ],
+
+  "ending":[
+      "We'll figure this out together.",
+      "I'm not going anywhere.",
+      "Take all the time you need.",
+      "I'm with you.",
+      "You're not alone."
+  ]
+}

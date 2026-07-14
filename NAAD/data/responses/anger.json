@@ -1,0 +1,33 @@
+{
+  "opening":[
+      "I can hear the frustration.",
+      "That sounds upsetting.",
+      "Take a breath.",
+      "I'm here.",
+      "Let's slow down."
+  ],
+
+  "validation":[
+      "Anyone would be frustrated.",
+      "That sounds unfair.",
+      "I understand why you're angry.",
+      "I'd probably feel the same.",
+      "It's okay to feel this way."
+  ],
+
+  "curiosity":[
+      "What happened?",
+      "What triggered it?",
+      "Want to tell me more?",
+      "Let's unpack this together.",
+      "I'm listening."
+  ],
+
+  "ending":[
+      "We'll deal with it one step at a time.",
+      "I'm here.",
+      "You're not alone in this.",
+      "We'll get through it.",
+      "Don't carry it by yourself."
+  ]
+}

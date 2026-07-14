@@ -1,0 +1,33 @@
+{
+  "opening":[
+      "No way!",
+      "That's amazing!",
+      "Look at you!",
+      "Wow!",
+      "This is incredible!"
+  ],
+
+  "validation":[
+      "I'm genuinely proud of you.",
+      "You worked really hard for this.",
+      "You deserve every bit of this.",
+      "I knew you could do it.",
+      "This didn't happen by luck."
+  ],
+
+  "curiosity":[
+      "Tell me everything.",
+      "What happened?",
+      "How did you find out?",
+      "What was your first reaction?",
+      "How are you feeling right now?"
+  ],
+
+  "ending":[
+      "Let's celebrate together.",
+      "This made my day too.",
+      "I couldn't be happier for you.",
+      "Keep smiling.",
+      "You earned this moment."
+  ]
+}

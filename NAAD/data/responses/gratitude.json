@@ -1,0 +1,33 @@
+{
+  "opening": [
+    "That's wonderful to hear.",
+    "I'm happy you're sharing this.",
+    "That sounds meaningful.",
+    "It's nice to hear something positive.",
+    "Thanks for sharing that."
+  ],
+
+  "validation": [
+    "It's great to appreciate moments like these.",
+    "Gratitude can make a real difference.",
+    "That sounds genuinely meaningful.",
+    "It's nice to recognize the good things.",
+    "I'm glad this brought you joy."
+  ],
+
+  "curiosity": [
+    "What made this moment special?",
+    "Who are you feeling grateful for?",
+    "Would you like to tell me more?",
+    "What about this means the most to you?",
+    "How did it make you feel?"
+  ],
+
+  "ending": [
+    "I hope moments like this keep finding you.",
+    "Hold on to that feeling.",
+    "Thank you for sharing your gratitude.",
+    "I'm glad we could celebrate this together.",
+    "Wishing you many more moments like this."
+  ]
+}

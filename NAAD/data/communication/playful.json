@@ -1,0 +1,11 @@
+{
+    "sentence_length":"medium",
+
+    "questions":true,
+
+    "emoji":false,
+
+    "contractions":true,
+
+    "gentle":true
+}

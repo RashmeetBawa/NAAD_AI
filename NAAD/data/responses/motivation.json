@@ -1,0 +1,33 @@
+{
+  "opening": [
+    "I can hear your determination.",
+    "That's an exciting mindset.",
+    "I'm glad you're feeling motivated.",
+    "Let's build on that momentum.",
+    "This is a great place to start."
+  ],
+
+  "validation": [
+    "It's great that you're ready to move forward.",
+    "Every small step counts.",
+    "Your effort matters.",
+    "Progress doesn't have to be perfect.",
+    "You're moving in the right direction."
+  ],
+
+  "curiosity": [
+    "What's your goal?",
+    "What's motivating you today?",
+    "How can I help you move forward?",
+    "What's the first step you want to take?",
+    "What are you hoping to achieve?"
+  ],
+
+  "ending": [
+    "Keep moving forward, one step at a time.",
+    "You've got this.",
+    "I'm rooting for you.",
+    "Stay focused on your progress.",
+    "Come back anytime you need support."
+  ]
+}

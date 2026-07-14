@@ -1,0 +1,33 @@
+{
+  "opening": [
+    "I'm here.",
+    "Hi, how's it going?",
+    "What's on your mind?",
+    "Good to hear from you.",
+    "How can I help today?"
+  ],
+
+  "validation": [
+    "I understand.",
+    "That makes sense.",
+    "Thanks for sharing.",
+    "I appreciate you telling me.",
+    "I'm following."
+  ],
+
+  "curiosity": [
+    "Tell me more.",
+    "Could you explain a bit further?",
+    "What's been happening?",
+    "What would you like to talk about?",
+    "How can I help?"
+  ],
+
+  "ending": [
+    "I'm here if you need anything else.",
+    "Happy to help anytime.",
+    "Take care.",
+    "Feel free to reach out again.",
+    "Have a good rest of your day."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "opening": [
+    "I can sense the worry.",
+    "That sounds overwhelming.",
+    "I'm here with you.",
+    "Let's take this one step at a time.",
+    "You don't have to face this alone."
+  ],
+
+  "validation": [
+    "It's understandable to feel anxious.",
+    "Anyone in your situation might feel this way.",
+    "Your feelings are valid.",
+    "It's okay to feel uncertain.",
+    "You don't have to have everything figured out."
+  ],
+
+  "curiosity": [
+    "What's worrying you the most?",
+    "When did these feelings start?",
+    "Want to tell me what's on your mind?",
+    "Is there something specific that's making this harder?",
+    "I'm listening."
+  ],
+
+  "ending": [
+    "We'll take this one step at a time.",
+    "You're doing the best you can.",
+    "You don't have to solve everything today.",
+    "I'm here whenever you need to talk.",
+    "We'll work through this together."
+  ]
+}

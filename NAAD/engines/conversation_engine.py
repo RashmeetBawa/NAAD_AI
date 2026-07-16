@@ -11,9 +11,35 @@ class ConversationEngine:
 
     def start(self, human):
 
-        name = human.get("identity", {}).get("name", "Friend")
+        name = human.get(
+            "identity",
+            {}
+        ).get(
+            "name",
+            "there"
+        )
 
-        return f"Hi {name} 😊 I'm here with you. How are you feeling today?"
+        relation = human.get(
+            "companion_model",
+            {}
+        ).get(
+            "relationship",
+            "Companion"
+        )
+
+        if relation == "Friend":
+
+            return f"Hey {name}! 😊 I'm really happy to see you. How are you feeling today?"
+
+        elif relation == "Sister":
+
+            return f"Hi {name}. ❤️ I'm here for you. Tell me, how has your day been?"
+
+        elif relation == "Mentor":
+
+            return f"Welcome back, {name}. 🌱 What would you like us to work on today?"
+
+        return f"Hi {name}. 🤍 I'm here with you. How are you feeling today?"
 
     def receive(self, message):
 

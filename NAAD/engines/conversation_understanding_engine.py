@@ -15,6 +15,8 @@ class ConversationUnderstandingEngine:
 
             "intent": "Conversation",
 
+            "message": message,
+
             "emotion": "Neutral",
 
             "need": "Connection",

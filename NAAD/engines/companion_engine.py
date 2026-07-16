@@ -3,71 +3,141 @@ class CompanionEngine:
     def __init__(self):
         pass
 
-    def analyse(self, reasoning, human_model):
+    def analyse(
+        self,
+        reasoning,
+        human_model,
+        conversation_understanding=None
+):
 
-        companion = human_model.get("companion_model", {})
+        companion = human_model.get(
+            "companion_model",
+            {}
+        )
 
-        companion_name = companion.get("name", "Buddy")
-        companion_type = companion.get("type", "Friend")
+        companion_name = companion.get(
+            "name",
+            "NAAD"
+        )
 
-        style = reasoning["conversation_style"]
+        relationship = companion.get(
+            "relationship",
+            "Companion"
+        )
 
-        # ----------------------------
+        style = reasoning.get(
+            "conversation_style",
+            "Warm"
+        )
+        emotion = "Neutral"
 
-        if companion_type == "Family Member":
+        if conversation_understanding:
+
+            emotion = conversation_understanding.get(
+                "emotion",
+                "Neutral"
+            )
+
+        # ----------------------------------------
+        # FRIEND
+        # ----------------------------------------
+
+        if relationship == "Friend":
 
             if style == "Calm":
 
                 response = (
-                    "I'm here with you. "
-                    "You don't have to explain everything. "
-                    "Take your time."
+                    "Hey, no pressure today. "
+                    "I'm happy just sitting here with you."
                 )
 
             elif style == "Warm":
 
                 response = (
-                    "You've been quiet today. "
-                    "I'm listening whenever you're ready."
+                    "You seem a little different today. "
+                    "Want to talk about what's been on your mind?"
                 )
 
             else:
 
                 response = (
-                    "How has your day been?"
+                    "So... what's been happening today?"
                 )
 
-        # ----------------------------
+        # ----------------------------------------
+        # SISTER
+        # ----------------------------------------
 
-        elif companion_type == "Friend":
+        elif relationship == "Sister":
 
             if style == "Calm":
 
                 response = (
-                    "Hey... no pressure today. "
-                    "Let's just talk."
+                    "Take your time. "
+                    "I'm right here with you."
                 )
 
             elif style == "Warm":
 
                 response = (
-                    "You seem quieter than usual. "
-                    "Want to tell me what's going on?"
+                    "You don't have to carry everything alone. "
+                    "Tell me what's bothering you."
                 )
 
             else:
 
                 response = (
-                    "What's happening today?"
+                    "How are you really feeling?"
                 )
 
-        # ----------------------------
+        # ----------------------------------------
+        # MENTOR
+        # ----------------------------------------
+
+        elif relationship == "Mentor":
+
+            if style == "Calm":
+
+                response = (
+                    "Let's slow down and understand what's happening first."
+                )
+
+            elif style == "Warm":
+
+                response = (
+                    "We'll work through this together. "
+                    "Tell me where you're struggling."
+                )
+
+            else:
+
+                response = (
+                    "What challenge are you facing today?"
+                )
+
+        # ----------------------------------------
+        # DEFAULT (NAAD)
+        # ----------------------------------------
 
         else:
 
-            response = (
-                "I'm here."
-            )
+            if style == "Calm":
+
+                response = (
+                    "I'm here with you."
+                )
+
+            elif style == "Warm":
+
+                response = (
+                    "I'm listening."
+                )
+
+            else:
+
+                response = (
+                    "Tell me what's on your mind."
+                )
 
         return {
 
@@ -75,7 +145,7 @@ class CompanionEngine:
 
             "name": companion_name,
 
-            "type": companion_type,
+            "relationship": relationship,
 
             "style": style,
 

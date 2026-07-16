@@ -1,16 +1,20 @@
 {
     "identity": {
-        "name": "Rio"
+        "name": "Rashmeet"
     },
     "companion_model": {
-        "name": "Dad",
-        "type": "Family Member",
-        "relationship": "",
+        "name": "NAAD",
+        "type": "AI Companion",
+        "relationship": "Companion",
         "traits": [
-            "Funny"
+            "Kind",
+            "Empathetic",
+            "Funny",
+            "Patient"
         ],
         "reason": "",
-        "expectations": []
+        "expectations": [],
+        "voice": "Female"
     },
     "behaviour": {
         "engine": "Behaviour",
@@ -19,7 +23,7 @@
             "Short responses observed"
         ],
         "metrics": {
-            "session_duration": 133.9,
+            "session_duration": 20.8,
             "message_count": 0,
             "average_reply_time": 0,
             "average_message_length": 0
@@ -30,19 +34,23 @@
         "goals": [],
         "important_events": [],
         "relationships": [],
-        "current_focus": ""
+        "current_focus": "Mental Health",
+        "last_emotion": "Sad",
+        "last_need": "Connection"
     },
     "memory": {
         "engine": "Memory",
         "profile_loaded": false,
-        "recent_memories": 33,
+        "recent_memories": 54,
         "long_term_memories": 1,
-        "conversation_count": 61
+        "conversation_count": 107
     },
     "human_state": {
-        "energy": "Unknown",
-        "engagement": "Unknown",
-        "focus": "Unknown"
+        "emotion": "Sad",
+        "energy": "Normal",
+        "need": "Connection",
+        "topic": "Mental Health",
+        "risk": "Low"
     },
     "resonance": {
         "overall": 100,
@@ -51,9 +59,10 @@
         "behaviour": 100
     },
     "voice": {
-        "average_volume": 0.0004,
-        "peak_volume": 0.0071,
+        "average_volume": 0.0033,
+        "peak_volume": 0.0841,
         "energy": "Low",
-        "silence_ratio": 1.0
-    }
+        "silence_ratio": 0.88
+    },
+    "vision": {}
 }

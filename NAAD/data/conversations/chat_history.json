@@ -247,6 +247,230 @@
         {
             "role": "naad",
             "message": "Hi.\n\nI'm listening.\n\nI'd like to know more.\n\nWhenever you're ready."
+        },
+        {
+            "role": "user",
+            "message": "good actually"
+        },
+        {
+            "role": "user",
+            "message": "sleepy and sick"
+        },
+        {
+            "role": "user",
+            "message": "sleepy and sick"
+        },
+        {
+            "role": "user",
+            "message": "sick and tired"
+        },
+        {
+            "role": "user",
+            "message": "sad and sleepy"
+        },
+        {
+            "role": "user",
+            "message": "sleepyyyy"
+        },
+        {
+            "role": "naad",
+            "message": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more."
+        },
+        {
+            "role": "user",
+            "message": "sad and tired"
+        },
+        {
+            "role": "naad",
+            "message": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more."
+        },
+        {
+            "role": "user",
+            "message": "sleepy and edgy"
+        },
+        {
+            "role": "naad",
+            "message": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more."
+        },
+        {
+            "timestamp": "2026-07-15 15:01:10.247014",
+            "user": "sleepy and edgy",
+            "naad": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more.",
+            "emotion": "Fatigue",
+            "topic": "General"
+        },
+        {
+            "role": "user",
+            "message": "i had a bad day today"
+        },
+        {
+            "role": "naad",
+            "message": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more."
+        },
+        {
+            "timestamp": "2026-07-15 15:01:41.016932",
+            "user": "i had a bad day today",
+            "naad": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more.",
+            "emotion": "Sad",
+            "topic": "General"
+        },
+        {
+            "role": "user",
+            "message": "suggest me how to elevate my mood"
+        },
+        {
+            "role": "naad",
+            "message": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more."
+        },
+        {
+            "timestamp": "2026-07-15 15:02:19.232393",
+            "user": "suggest me how to elevate my mood",
+            "naad": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more.",
+            "emotion": "Neutral",
+            "topic": "General"
+        },
+        {
+            "role": "user",
+            "message": "sleepy and sick"
+        },
+        {
+            "role": "naad",
+            "message": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more."
+        },
+        {
+            "timestamp": "2026-07-15 16:15:21.012205",
+            "user": "sleepy and sick",
+            "naad": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more.",
+            "emotion": "Fatigue",
+            "topic": "Health"
+        },
+        {
+            "role": "user",
+            "message": "give remedy"
+        },
+        {
+            "role": "naad",
+            "message": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more."
+        },
+        {
+            "timestamp": "2026-07-15 16:15:51.334588",
+            "user": "give remedy",
+            "naad": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more.",
+            "emotion": "Neutral",
+            "topic": "General"
+        },
+        {
+            "role": "user",
+            "message": "sllepy"
+        },
+        {
+            "role": "naad",
+            "message": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more."
+        },
+        {
+            "timestamp": "2026-07-15 16:28:04.344609",
+            "user": "sllepy",
+            "naad": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more.",
+            "emotion": "Neutral",
+            "topic": "General"
+        },
+        {
+            "role": "user",
+            "message": "sleepy"
+        },
+        {
+            "role": "naad",
+            "message": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more."
+        },
+        {
+            "timestamp": "2026-07-15 16:42:36.322607",
+            "user": "sleepy",
+            "naad": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more.",
+            "emotion": "Fatigue",
+            "topic": "General"
+        },
+        {
+            "role": "user",
+            "message": "bad"
+        },
+        {
+            "role": "naad",
+            "message": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more."
+        },
+        {
+            "timestamp": "2026-07-15 16:43:56.474053",
+            "user": "bad",
+            "naad": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more.",
+            "emotion": "Neutral",
+            "topic": "General"
+        },
+        {
+            "role": "user",
+            "message": "sleepy and sad"
+        },
+        {
+            "role": "naad",
+            "message": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more."
+        },
+        {
+            "timestamp": "2026-07-15 17:13:43.803425",
+            "user": "sleepy and sad",
+            "naad": "\n\nI noticed voice energy is lower than normal.\n\nThe user appears mentally fatigued.\n\nAs your naad, I'm with you.\n\nTell me a little more.",
+            "emotion": "Sad",
+            "topic": "General"
+        },
+        {
+            "role": "user",
+            "message": "sleepy and sad"
+        },
+        {
+            "role": "user",
+            "message": "sleepy and sad"
+        },
+        {
+            "role": "user",
+            "message": "sleepy and sad"
+        },
+        {
+            "role": "naad",
+            "message": ""
+        },
+        {
+            "timestamp": "2026-07-15 18:09:11.148895",
+            "user": "sleepy and sad",
+            "naad": "",
+            "emotion": "Sad",
+            "topic": "General"
+        },
+        {
+            "role": "user",
+            "message": "sleepy and sad"
+        },
+        {
+            "role": "naad",
+            "message": ""
+        },
+        {
+            "timestamp": "2026-07-15 18:11:42.349890",
+            "user": "sleepy and sad",
+            "naad": "",
+            "emotion": "Sad",
+            "topic": "General"
+        },
+        {
+            "role": "user",
+            "message": "sad and distressed"
+        },
+        {
+            "role": "naad",
+            "message": ""
+        },
+        {
+            "timestamp": "2026-07-15 19:48:49.405236",
+            "user": "sad and distressed",
+            "naad": "",
+            "emotion": "Sad",
+            "topic": "Mental Health"
         }
     ]
 }

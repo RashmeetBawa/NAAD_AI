@@ -73,15 +73,11 @@ class HumanModelEngine:
 
     # ------------------------
 
-    def update_state(
+    def update_state(self, conversation_understanding):
 
-    self,
+        model = self.load()
 
-    conversation_understanding
-
-):
-
-        self.model["human_state"] = {
+        model["human_state"] = {
 
             "emotion": conversation_understanding.get(
                 "emotion",
@@ -110,6 +106,8 @@ class HumanModelEngine:
 
         }
 
+        self.save(model)
+
     def update_context(
 
     self,
@@ -118,26 +116,99 @@ class HumanModelEngine:
 
 ):
 
-        self.model["context"]["current_focus"] = (
+        model = self.load()
+
+        if "context" not in model:
+
+            model["context"] = {}
+
+        model["context"]["current_focus"] = (
             conversation_understanding.get(
                 "topic",
                 ""
             )
         )
 
-        self.model["context"]["last_emotion"] = (
+        model["context"]["last_emotion"] = (
             conversation_understanding.get(
                 "emotion",
                 ""
             )
         )
 
-        self.model["context"]["last_need"] = (
+        model["context"]["last_need"] = (
             conversation_understanding.get(
                 "need",
                 ""
             )
         )
+
+        self.save(model)
+
+    def ensure_profile(self):
+
+        model = self.load()
+
+        if "identity" not in model:
+            model["identity"] = {}
+
+        if "companion_model" not in model:
+            model["companion_model"] = {}
+
+        # ------------------------------
+        # Ask Name
+        # ------------------------------
+
+        if model["identity"].get("name", "") == "":
+
+            print("\n🌸 Welcome to NAAD 🌸\n")
+
+            name = input(
+                "What should I call you?\nYou : "
+            )
+
+            model["identity"]["name"] = name
+
+        # ------------------------------
+        # Ask Companion Preference
+        # ------------------------------
+
+        if model["companion_model"].get(
+            "relationship",
+            ""
+        ) == "":
+
+            print("\nHow would you like NAAD to be?\n")
+
+            print("1. Friend 😊")
+            print("2. Sister ❤️")
+            print("3. Mentor 🌱")
+            print("4. Just NAAD 🤍")
+
+            choice = input("\nChoice : ")
+
+            mapping = {
+
+                "1": "Friend",
+
+                "2": "Sister",
+
+                "3": "Mentor",
+
+                "4": "Companion"
+
+            }
+
+            relationship = mapping.get(
+                choice,
+                "Companion"
+            )
+
+            model["companion_model"]["relationship"] = relationship
+
+        self.save(model)
+
+        return model
 
     def get_model(self):
 

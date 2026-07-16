@@ -42,6 +42,8 @@ class CognitiveResponseEngine:
             emotion
         )
 
+        user_message = conversation_understanding.get("message", "")
+
         communication = self.knowledge.get_communication(
             communication_style
         )
@@ -154,6 +156,8 @@ class CognitiveResponseEngine:
         final_response = self.composer.compose(
 
             response=response,
+
+            user_message=user_message,
 
             personalities=personalities,
 

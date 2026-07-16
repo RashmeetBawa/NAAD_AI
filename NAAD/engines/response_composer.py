@@ -8,31 +8,33 @@ class ResponseComposer:
 
     def compose(
 
-        self,
+            self,
 
-        response,
+            response,
 
-        personalities,
+            personalities,
 
-        communication,
+            communication,
 
-        reasoning,
+            reasoning,
 
-        learning,
+            learning,
 
-        relationship,
+            relationship,
 
-        observation,
+            observation,
 
-        understanding,
+            understanding,
 
-        companion_name,
+            companion_name,
 
-        companion_style,
+            companion_style,
 
-        conversation_goal,
+            conversation_goal,
 
-        conversation_strategy
+            conversation_strategy,
+
+            user_message=""
 
     ):
 
@@ -70,13 +72,17 @@ class ResponseComposer:
 
         if learning.get("likes_questions", True):
 
-            if response.get("curiosity"):
+            # if response.get("curiosity"):
 
-                curiosity = random.choice(
-                    response["curiosity"]
-                )
+            #     curiosity = random.choice(
+            #         response["curiosity"]
+            #     )
 
+            if response.get("curiosity") and not response.get("message"):
+                curiosity = random.choice(response["curiosity"])
                 final_response.append(curiosity)
+
+                # final_response.append(curiosity)
 
         # -------------------------------------------------
         # ENDING
@@ -96,55 +102,63 @@ class ResponseComposer:
 
         text = "\n\n".join(final_response)
 
+        # user_message = response.get("message", "")
+
+        if user_message:
+            if "because" in user_message.lower():
+                text += "\n\nCan you tell me more about that?"
+            elif len(user_message.split()) > 12:
+                text += "\n\nI want to understand better. What has this been like for you?"
+
         # -----------------------------------------
         # Observation Awareness
         # -----------------------------------------
 
-        if observation:
+        # if observation:
 
-            important = observation[0]
+        #     important = observation[0]
 
-            text += f"\n\nI noticed {important.lower()}"
+        #     text += f"\n\nI noticed {important.lower()}"
 
         # -----------------------------------------
         # Human Understanding
         # -----------------------------------------
 
-        if understanding:
+        # if understanding:
 
-            thought = understanding[0]
+        #     thought = understanding[0]
 
-            if thought not in text:
+        #     if thought not in text:
 
-                text += f"\n\n{thought}"
+        #         text += f"\n\n{thought}"
 
-        # -----------------------------------------
-        # Companion Identity
-        # -----------------------------------------
+        # # -----------------------------------------
+        # # Companion Identity
+        # # -----------------------------------------
 
-        if companion_name:
+        # if companion_name:
 
-            text += f"\n\nAs your {companion_name.lower()}, I'm with you."
+        #     text += f"\n\nAs your {companion_name.lower()}, I'm with you."
 
-        # -----------------------------------------
-        # Conversation Goal
-        # -----------------------------------------
+        # # -----------------------------------------
+        # # Conversation Goal
+        # # -----------------------------------------
 
-        if conversation_goal == "Provide Support":
+        # if conversation_goal == "Provide Support":
 
-            text += "\n\nLet's work through this together."
+        #     text += "\n\nLet's work through this together."
 
-        elif conversation_goal == "Explore":
+        # elif conversation_goal == "Explore":
 
-            text += "\n\nTell me a little more."
+        #     text += "\n\nTell me a little more."
 
-        elif conversation_goal == "Celebrate":
+        # elif conversation_goal == "Celebrate":
 
-            text += "\n\nI'm genuinely happy for you."
+        #     text += "\n\nI'm genuinely happy for you."
 
-        if reasoning.get("guidance"):
+        # if reasoning.get("guidance"):
 
-            text += "\n\n" + reasoning["guidance"]
+        #     text += "\n\n" + reasoning["guidance"]
 
         text = self.apply_personality(
             text,

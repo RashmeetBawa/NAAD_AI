@@ -1,2 +1,2 @@
 # NAAD_AI
-Lessgoo
+NAAD AI Frontend and Backend
